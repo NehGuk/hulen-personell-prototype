@@ -1,4 +1,4 @@
-# Hulen Admin
+# Hulen Personell | Prototype
 
 `under construction`
 
@@ -32,7 +32,7 @@ Assuming you have NodeJS installed, just clone the repo and install its dependen
 
 ```shell
 git clone <repo-url>
-cd hulen-admin
+cd hulen-personell-prototype
 pnpm install
 pnpm dev
 ```
