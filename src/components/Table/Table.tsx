@@ -1,5 +1,5 @@
-import type { MemberRow } from "../../types/types"
-import { formatPeriod } from "../../ultils/formatPeriod"
+import { CURRENT_SEMESTER, type MemberRow } from "../../types/types"
+import { formatSemester } from "../../ultils/formatSemester"
 import { Check, FileText, Skull } from "lucide-react"
 
 type TableProps = {
@@ -17,9 +17,9 @@ export default function Table({ rows }: TableProps) {
 
   const sortedRows = [...rows].sort(
     (a, b) =>
-      a.role.role.localeCompare(b.role.role, "nb") ||
-      a.member.full_name.localeCompare(b.member.full_name, "nb") ||
-      b.role.period.localeCompare(a.role.period)
+      a.role.roleName.localeCompare(b.role.roleName, "nb") ||
+      a.member.name.localeCompare(b.member.name, "nb") ||
+      b.role.semester.localeCompare(a.role.semester)
   )
 
   return (
@@ -33,7 +33,7 @@ export default function Table({ rows }: TableProps) {
             <th className="pl-3 pr-5 pt-3 pb-3 whitespace-nowrap">Email</th>
             <th className="pl-3 pr-5 pt-3 pb-3 whitespace-nowrap">Phone</th>
             <th className="pl-3 pr-5 pt-3 pb-3 whitespace-nowrap">Team leader</th>
-            <th className="pl-3 pr-5 pt-3 pb-3 whitespace-nowrap">Active contract</th>
+            <th className="pl-3 pr-5 pt-3 pb-3 whitespace-nowrap">Active</th>
             <th className="pl-3 pr-5 pt-3 pb-3 whitespace-nowrap">Contract</th>
             <th className="pl-3 pr-5 pt-3 pb-3 whitespace-nowrap">Points</th>
             <th className="pl-3 pr-5 pt-3 pb-3 whitespace-nowrap">Dugnad</th>
@@ -41,26 +41,26 @@ export default function Table({ rows }: TableProps) {
         </thead>
         <tbody>
           {sortedRows.map(({ member: m, role: r }) => (
-            <tr key={`${m.id}-${r.period}-${r.role}`} className="border-b border-white/5 hover:bg-white/5">
-              <td className="py-4 md:py-2 pl-3 pr-5 whitespace-nowrap">{r.role}</td>
-              <td className="pl-3 pr-5 whitespace-nowrap">{formatPeriod(r.period)}</td>
+            <tr key={`${m.id}-${r.semester}-${r.roleName}`} className="border-b border-white/5 hover:bg-white/5">
+              <td className="py-4 md:py-2 pl-3 pr-5 whitespace-nowrap">{r.roleName}</td>
+              <td className="pl-3 pr-5 whitespace-nowrap">{formatSemester(r.semester)}</td>
               <td
-                className={`pl-3 pr-5 whitespace-nowrap transition-transform duration-200 hover:underline underline-offset-3 cursor-pointer ${r.is_team_leader ? "text-deep-yellow font-medium" : ""}`}
+                className={`pl-3 pr-5 whitespace-nowrap transition-transform duration-200 hover:underline underline-offset-3 cursor-pointer ${r.isTeamLeader ? "text-deep-yellow font-medium" : ""}`}
               >
-                {m.full_name}
+                {m.name}
               </td>
               <td className="pl-3 pr-5 whitespace-nowrap">{m.email}</td>
-              <td className="pl-3 pr-5 whitespace-nowrap">{m.phone_number}</td>
+              <td className="pl-3 pr-5 whitespace-nowrap">{m.phone}</td>
               <td className="pl-3 pr-5 whitespace-nowrap text-deep-yellow">
-                {r.is_team_leader && <Check size={20} className="text-deep-yellow" strokeWidth={1} />}
+                {r.isTeamLeader && <Check size={20} className="text-deep-yellow" strokeWidth={1} />}
               </td>
-              <td className="pl-3 pr-5 whitespace-nowrap">{r.active_contract ? "Yep" : "Nope"}</td>
+              <td className="pl-3 pr-5 whitespace-nowrap">{r.semester === CURRENT_SEMESTER && r.endedOn === null ? "Yep" : "Nope"}</td>
               <td className="pl-3 pr-5 whitespace-nowrap">
                 <a href="/sample-contract-models/contract-sample.pdf" target="_blank">
                   <FileText
                     size={18}
                     strokeWidth={1}
-                    className={`${r.active_contract ? "text-white hover:text-deep-yellow" : "text-white/50 hover:text-deep-yellow"}`}
+                    className={`${r.semester === CURRENT_SEMESTER && r.endedOn === null ? "text-white hover:text-deep-yellow" : "text-white/50 hover:text-deep-yellow"}`}
                   />
                 </a>
               </td>

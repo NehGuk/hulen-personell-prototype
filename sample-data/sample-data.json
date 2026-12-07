@@ -1,1290 +1,2067 @@
 [
   {
     "id": "00000000-0000-4000-8000-000000000001",
-    "full_name": "Ingrid Haugen",
+    "name": "Ingrid Haugen",
     "email": "ingrid.haugen@example.com",
-    "phone_number": "+47 000 00 001",
-    "address_line_1": "Fjellveien 14",
-    "address_line_2": null,
-    "postal_code": "5019",
-    "city": "Bergen",
-    "date_of_birth": "1985-03-12",
+    "phone": "+47 000 00 001",
+    "nextOfKin": {
+      "name": "Per Haugen",
+      "phone": "+47 000 01 001"
+    },
+    "points": 33,
+    "extended": {
+      "dateOfBirth": "1985-03-12",
+      "addressLine1": "Fjellveien 14",
+      "addressLine2": null,
+      "postalCode": "5019",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_2",
-        "role": "SoMe",
-        "is_team_leader": true,
-        "is_call_attendant": true,
-        "active_contract": true,
-        "contract_path": "https://www.blablabla.no/example65769355962"
+        "semester": "2026-2",
+        "roleId": 7,
+        "roleName": "DJ",
+        "isCallAttendant": false,
+        "team": 1,
+        "isTeamLeader": true,
+        "contractLink": "https://example.com/contracts/ingrid-haugen-2026-2.pdf",
+        "endedOn": null
       },
       {
-        "period": "2025_1",
-        "role": "Artistvert",
-        "is_team_leader": false,
-        "is_call_attendant": true,
-        "active_contract": false,
-        "contract_path": "https://www.blablabla.no/example65769355962"
+        "semester": "2024-2",
+        "roleId": 10,
+        "roleName": "Catering",
+        "isCallAttendant": true,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/ingrid-haugen-2024-2.pdf",
+        "endedOn": null
       }
     ],
-    "points": 33,
-    "dugnads": ["2026_2", "2025_2"],
-    "next_of_kin_full_name": "Per Haugen",
-    "next_of_kin_phone_number": "+47 000 01 001"
+    "dugnads": []
   },
   {
     "id": "00000000-0000-4000-8000-000000000002",
-    "full_name": "Magnus Solberg",
+    "name": "Magnus Solberg",
     "email": "magnus.solberg@example.com",
-    "phone_number": "+47 000 00 002",
-    "address_line_1": "Lyngveien 3",
-    "address_line_2": null,
-    "postal_code": "5032",
-    "city": "Bergen",
-    "date_of_birth": "1991-07-24",
+    "phone": "+47 000 00 002",
+    "nextOfKin": {
+      "name": "Kari Solberg",
+      "phone": "+47 000 01 002"
+    },
+    "points": 37,
+    "extended": {
+      "dateOfBirth": "1991-07-24",
+      "addressLine1": "Lyngveien 3",
+      "addressLine2": null,
+      "postalCode": "5032",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_2",
-        "role": "Catering",
-        "is_team_leader": true,
-        "is_call_attendant": false,
-        "active_contract": true,
-        "contract_path": "https://www.blablabla.no/example53295618879"
+        "semester": "2026-2",
+        "roleId": 7,
+        "roleName": "DJ",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/magnus-solberg-2026-2.pdf",
+        "endedOn": null
       },
       {
-        "period": "2025_1",
-        "role": "Catering",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2024-2",
+        "roleId": 7,
+        "roleName": "DJ",
+        "isCallAttendant": true,
+        "team": 3,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/magnus-solberg-2024-2.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2023-2",
+        "roleId": 8,
+        "roleName": "Foto",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/magnus-solberg-2023-2.pdf",
+        "endedOn": null
       }
     ],
-    "points": 37,
-    "dugnads": ["2025_2"],
-    "next_of_kin_full_name": "Kari Solberg",
-    "next_of_kin_phone_number": "+47 000 01 002"
+    "dugnads": ["2026-2"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000003",
-    "full_name": "Sara Lindqvist",
+    "name": "Sara Lindqvist",
     "email": "sara.lindqvist@example.com",
-    "phone_number": "+47 000 00 003",
-    "address_line_1": "Solhaugen 7B",
-    "address_line_2": "Leil. 201",
-    "postal_code": "5058",
-    "city": "Bergen",
-    "date_of_birth": "1988-11-02",
+    "phone": "+47 000 00 003",
+    "nextOfKin": {
+      "name": "Anders Lindqvist",
+      "phone": "+47 000 01 003"
+    },
+    "points": 6,
+    "extended": {
+      "dateOfBirth": "1988-11-02",
+      "addressLine1": "Solhaugen 7B",
+      "addressLine2": "Leil. 201",
+      "postalCode": "5058",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_1",
-        "role": "DJ",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2026-2",
+        "roleId": 6,
+        "roleName": "Artistvert",
+        "isCallAttendant": true,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/sara-lindqvist-2026-2.pdf",
+        "endedOn": null
       },
       {
-        "period": "2025_1",
-        "role": "DJ",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": "https://www.blablabla.no/example47829028868"
+        "semester": "2026-1",
+        "roleId": 9,
+        "roleName": "Stagecrew",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/sara-lindqvist-2026-1.pdf",
+        "endedOn": null
       }
     ],
-    "points": 6,
-    "dugnads": [],
-    "next_of_kin_full_name": "Anders Lindqvist",
-    "next_of_kin_phone_number": "+47 000 01 003"
+    "dugnads": ["2026-1"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000004",
-    "full_name": "Henrik Dahl",
+    "name": "Henrik Dahl",
     "email": "henrik.dahl@example.com",
-    "phone_number": "+47 000 00 004",
-    "address_line_1": "Strandkaien 22",
-    "address_line_2": null,
-    "postal_code": "5013",
-    "city": "Bergen",
-    "date_of_birth": "1979-01-30",
+    "phone": "+47 000 00 004",
+    "nextOfKin": {
+      "name": "Berit Dahl",
+      "phone": "+47 000 01 004"
+    },
+    "points": 19,
+    "extended": {
+      "dateOfBirth": "1979-01-30",
+      "addressLine1": "Strandkaien 22",
+      "addressLine2": null,
+      "postalCode": "5013",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_2",
-        "role": "Styret",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": true,
-        "contract_path": "https://www.blablabla.no/example30222629416"
-      },
-      {
-        "period": "2025_2",
-        "role": "Plakat",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2026-1",
+        "roleId": 5,
+        "roleName": "Booking",
+        "isCallAttendant": true,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/henrik-dahl-2026-1.pdf",
+        "endedOn": null
       }
     ],
-    "points": 19,
-    "dugnads": [],
-    "next_of_kin_full_name": "Berit Dahl",
-    "next_of_kin_phone_number": "+47 000 01 004"
+    "dugnads": ["2026-1"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000005",
-    "full_name": "Nora Eikeland",
+    "name": "Nora Eikeland",
     "email": "nora.eikeland@example.com",
-    "phone_number": "+47 000 00 005",
-    "address_line_1": "Bakkegaten 9",
-    "address_line_2": "2. etg.",
-    "postal_code": "5011",
-    "city": "Bergen",
-    "date_of_birth": "1995-05-18",
+    "phone": "+47 000 00 005",
+    "nextOfKin": {
+      "name": "Eirik Eikeland",
+      "phone": "+47 000 01 005"
+    },
+    "points": 22,
+    "extended": {
+      "dateOfBirth": "1995-05-18",
+      "addressLine1": "Bakkegaten 9",
+      "addressLine2": "2. etg.",
+      "postalCode": "5011",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_1",
-        "role": "IT-utvikler",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2026-2",
+        "roleId": 9,
+        "roleName": "Stagecrew",
+        "isCallAttendant": true,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/nora-eikeland-2026-2.pdf",
+        "endedOn": "2026-11-03"
       },
       {
-        "period": "2024_2",
-        "role": "Design",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": "https://www.blablabla.no/example53706802333"
+        "semester": "2024-1",
+        "roleId": 7,
+        "roleName": "DJ",
+        "isCallAttendant": false,
+        "team": 3,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/nora-eikeland-2024-1.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2023-2",
+        "roleId": 2,
+        "roleName": "Bartender",
+        "isCallAttendant": false,
+        "team": 3,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/nora-eikeland-2023-2.pdf",
+        "endedOn": null
       }
     ],
-    "points": 22,
-    "dugnads": ["2025_2"],
-    "next_of_kin_full_name": "Eirik Eikeland",
-    "next_of_kin_phone_number": "+47 000 01 005"
+    "dugnads": ["2024-1"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000006",
-    "full_name": "Tobias Berg",
+    "name": "Tobias Berg",
     "email": "tobias.berg@example.com",
-    "phone_number": "+47 000 00 006",
-    "address_line_1": "Skogveien 41",
-    "address_line_2": null,
-    "postal_code": "5072",
-    "city": "Bergen",
-    "date_of_birth": "1993-09-09",
+    "phone": "+47 000 00 006",
+    "nextOfKin": {
+      "name": "Lise Berg",
+      "phone": "+47 000 01 006"
+    },
+    "points": 17,
+    "extended": {
+      "dateOfBirth": "1993-09-09",
+      "addressLine1": "Skogveien 41",
+      "addressLine2": null,
+      "postalCode": "5072",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_2",
-        "role": "Bartender",
-        "is_team_leader": true,
-        "is_call_attendant": false,
-        "active_contract": true,
-        "contract_path": "https://www.blablabla.no/example02724241873"
+        "semester": "2026-2",
+        "roleId": 2,
+        "roleName": "Bartender",
+        "isCallAttendant": false,
+        "team": 2,
+        "isTeamLeader": true,
+        "contractLink": "https://example.com/contracts/tobias-berg-2026-2.pdf",
+        "endedOn": null
       },
       {
-        "period": "2025_2",
-        "role": "Styret",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": "https://www.blablabla.no/example02724241873"
+        "semester": "2025-2",
+        "roleId": 2,
+        "roleName": "Bartender",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/tobias-berg-2025-2.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2024-2",
+        "roleId": 10,
+        "roleName": "Catering",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/tobias-berg-2024-2.pdf",
+        "endedOn": null
       }
     ],
-    "points": 17,
-    "dugnads": ["2024_2"],
-    "next_of_kin_full_name": "Lise Berg",
-    "next_of_kin_phone_number": "+47 000 01 006"
+    "dugnads": ["2025-2", "2024-2"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000007",
-    "full_name": "Emma Vik",
+    "name": "Emma Vik",
     "email": "emma.vik@example.com",
-    "phone_number": "+47 000 00 007",
-    "address_line_1": "Havnegaten 5",
-    "address_line_2": "Leil. 14",
-    "postal_code": "5003",
-    "city": "Bergen",
-    "date_of_birth": "1998-12-21",
+    "phone": "+47 000 00 007",
+    "nextOfKin": {
+      "name": "Ole Vik",
+      "phone": "+47 000 01 007"
+    },
+    "points": 12,
+    "extended": {
+      "dateOfBirth": "1998-12-21",
+      "addressLine1": "Havnegaten 5",
+      "addressLine2": "Leil. 14",
+      "postalCode": "5003",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_2",
-        "role": "Stagecrew",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": true,
-        "contract_path": "https://www.blablabla.no/example34479113980"
+        "semester": "2026-2",
+        "roleId": 4,
+        "roleName": "SoMe",
+        "isCallAttendant": true,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/emma-vik-2026-2.pdf",
+        "endedOn": null
       },
       {
-        "period": "2024_2",
-        "role": "Catering",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2025-2",
+        "roleId": 11,
+        "roleName": "Design",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/emma-vik-2025-2.pdf",
+        "endedOn": null
       }
     ],
-    "points": 12,
-    "dugnads": [],
-    "next_of_kin_full_name": "Ole Vik",
-    "next_of_kin_phone_number": "+47 000 01 007"
+    "dugnads": ["2026-2", "2025-2"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000008",
-    "full_name": "Jonas Strand",
+    "name": "Jonas Strand",
     "email": "jonas.strand@example.com",
-    "phone_number": "+47 000 00 008",
-    "address_line_1": "Blåbærveien 8",
-    "address_line_2": null,
-    "postal_code": "5035",
-    "city": "Bergen",
-    "date_of_birth": "1990-04-15",
+    "phone": "+47 000 00 008",
+    "nextOfKin": {
+      "name": "Siri Strand",
+      "phone": "+47 000 01 008"
+    },
+    "points": 42,
+    "extended": {
+      "dateOfBirth": "1990-04-15",
+      "addressLine1": "Blåbærveien 8",
+      "addressLine2": null,
+      "postalCode": "5035",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2025_1",
-        "role": "IT-utvikler",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2026-2",
+        "roleId": 11,
+        "roleName": "Design",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": true,
+        "contractLink": "https://example.com/contracts/jonas-strand-2026-2.pdf",
+        "endedOn": null
       },
       {
-        "period": "2024_2",
-        "role": "Artistvert",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2023-2",
+        "roleId": 4,
+        "roleName": "SoMe",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/jonas-strand-2023-2.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2023-1",
+        "roleId": 13,
+        "roleName": "Redaksjon",
+        "isCallAttendant": true,
+        "team": null,
+        "isTeamLeader": true,
+        "contractLink": "https://example.com/contracts/jonas-strand-2023-1.pdf",
+        "endedOn": null
       }
     ],
-    "points": 42,
-    "dugnads": ["2025_1"],
-    "next_of_kin_full_name": "Siri Strand",
-    "next_of_kin_phone_number": "+47 000 01 008"
+    "dugnads": ["2026-2", "2023-2", "2023-1"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000009",
-    "full_name": "Lea Moen",
+    "name": "Lea Moen",
     "email": "lea.moen@example.com",
-    "phone_number": "+47 000 00 009",
-    "address_line_1": "Kirkeveien 17",
-    "address_line_2": null,
-    "postal_code": "5037",
-    "city": "Bergen",
-    "date_of_birth": "2001-02-27",
+    "phone": "+47 000 00 009",
+    "nextOfKin": {
+      "name": "Marit Moen",
+      "phone": "+47 000 01 009"
+    },
+    "points": 18,
+    "extended": {
+      "dateOfBirth": "2001-02-27",
+      "addressLine1": "Kirkeveien 17",
+      "addressLine2": null,
+      "postalCode": "5037",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2025_1",
-        "role": "Materialforvalter",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2026-2",
+        "roleId": 2,
+        "roleName": "Bartender",
+        "isCallAttendant": false,
+        "team": 1,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/lea-moen-2026-2.pdf",
+        "endedOn": null
       },
       {
-        "period": "2023_2",
-        "role": "IT-utvikler",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": "https://www.blablabla.no/example37914765120"
+        "semester": "2023-2",
+        "roleId": 4,
+        "roleName": "SoMe",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/lea-moen-2023-2.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2023-1",
+        "roleId": 14,
+        "roleName": "Materialforvalter",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/lea-moen-2023-1.pdf",
+        "endedOn": null
       }
     ],
-    "points": 18,
-    "dugnads": ["2025_1", "2024_1"],
-    "next_of_kin_full_name": "Marit Moen",
-    "next_of_kin_phone_number": "+47 000 01 009"
+    "dugnads": ["2023-1"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000010",
-    "full_name": "Oscar Hagen",
+    "name": "Oscar Hagen",
     "email": "oscar.hagen@example.com",
-    "phone_number": "+47 000 00 010",
-    "address_line_1": "Elvegaten 30",
-    "address_line_2": "H0201",
-    "postal_code": "5006",
-    "city": "Bergen",
-    "date_of_birth": "1999-08-06",
+    "phone": "+47 000 00 010",
+    "nextOfKin": {
+      "name": "Terje Hagen",
+      "phone": "+47 000 01 010"
+    },
+    "points": 31,
+    "extended": {
+      "dateOfBirth": "1999-08-06",
+      "addressLine1": "Elvegaten 30",
+      "addressLine2": "H0201",
+      "postalCode": "5006",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_2",
-        "role": "Catering",
-        "is_team_leader": false,
-        "is_call_attendant": true,
-        "active_contract": true,
-        "contract_path": "https://www.blablabla.no/example76956205874"
-      },
-      {
-        "period": "2026_1",
-        "role": "Foto",
-        "is_team_leader": false,
-        "is_call_attendant": true,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2026-2",
+        "roleId": 15,
+        "roleName": "IT-utvikler",
+        "isCallAttendant": true,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/oscar-hagen-2026-2.pdf",
+        "endedOn": null
       }
     ],
-    "points": 31,
-    "dugnads": [],
-    "next_of_kin_full_name": "Terje Hagen",
-    "next_of_kin_phone_number": "+47 000 01 010"
+    "dugnads": []
   },
   {
     "id": "00000000-0000-4000-8000-000000000011",
-    "full_name": "Maja Nilsen",
+    "name": "Maja Nilsen",
     "email": "maja.nilsen@example.com",
-    "phone_number": "+47 000 00 011",
-    "address_line_1": "Granveien 12",
-    "address_line_2": null,
-    "postal_code": "5081",
-    "city": "Bergen",
-    "date_of_birth": "1984-06-19",
+    "phone": "+47 000 00 011",
+    "nextOfKin": {
+      "name": "Jon Nilsen",
+      "phone": "+47 000 01 011"
+    },
+    "points": 57,
+    "extended": {
+      "dateOfBirth": "1984-06-19",
+      "addressLine1": "Granveien 12",
+      "addressLine2": null,
+      "postalCode": "5081",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2025_1",
-        "role": "SoMe",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2026-2",
+        "roleId": 2,
+        "roleName": "Bartender",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/maja-nilsen-2026-2.pdf",
+        "endedOn": null
       },
       {
-        "period": "2024_1",
-        "role": "Booking",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": "https://www.blablabla.no/example56462774331"
+        "semester": "2026-1",
+        "roleId": 2,
+        "roleName": "Bartender",
+        "isCallAttendant": false,
+        "team": 2,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/maja-nilsen-2026-1.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2024-1",
+        "roleId": 6,
+        "roleName": "Artistvert",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/maja-nilsen-2024-1.pdf",
+        "endedOn": null
       }
     ],
-    "points": 57,
-    "dugnads": ["2024_1"],
-    "next_of_kin_full_name": "Jon Nilsen",
-    "next_of_kin_phone_number": "+47 000 01 011"
+    "dugnads": ["2026-2", "2026-1", "2024-1"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000012",
-    "full_name": "Filip Aas",
+    "name": "Filip Aas",
     "email": "filip.aas@example.com",
-    "phone_number": "+47 000 00 012",
-    "address_line_1": "Tunet 2",
-    "address_line_2": null,
-    "postal_code": "5143",
-    "city": "Bergen",
-    "date_of_birth": "2003-10-03",
+    "phone": "+47 000 00 012",
+    "nextOfKin": {
+      "name": "Hanne Aas",
+      "phone": "+47 000 01 012"
+    },
+    "points": 9,
+    "extended": {
+      "dateOfBirth": "2003-10-03",
+      "addressLine1": "Tunet 2",
+      "addressLine2": null,
+      "postalCode": "5143",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_2",
-        "role": "Styret",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": true,
-        "contract_path": "https://www.blablabla.no/example63976862932"
+        "semester": "2026-2",
+        "roleId": 3,
+        "roleName": "Vert",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/filip-aas-2026-2.pdf",
+        "endedOn": null
       },
       {
-        "period": "2024_2",
-        "role": "Materialforvalter",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2025-2",
+        "roleId": 13,
+        "roleName": "Redaksjon",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/filip-aas-2025-2.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2024-2",
+        "roleId": 9,
+        "roleName": "Stagecrew",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/filip-aas-2024-2.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2024-1",
+        "roleId": 3,
+        "roleName": "Vert",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/filip-aas-2024-1.pdf",
+        "endedOn": null
       }
     ],
-    "points": 9,
-    "dugnads": ["2026_1", "2025_2", "2024_1"],
-    "next_of_kin_full_name": "Hanne Aas",
-    "next_of_kin_phone_number": "+47 000 01 012"
+    "dugnads": ["2026-2", "2025-2", "2024-1"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000013",
-    "full_name": "Sofie Brekke",
+    "name": "Sofie Brekke",
     "email": "sofie.brekke@example.com",
-    "phone_number": "+47 000 00 013",
-    "address_line_1": "Marienlystveien 6",
-    "address_line_2": "Leil. 3",
-    "postal_code": "5068",
-    "city": "Bergen",
-    "date_of_birth": "1996-01-11",
+    "phone": "+47 000 00 013",
+    "nextOfKin": {
+      "name": "Martin Brekke",
+      "phone": "+47 000 01 013"
+    },
+    "points": 24,
+    "extended": {
+      "dateOfBirth": "1996-01-11",
+      "addressLine1": "Marienlystveien 6",
+      "addressLine2": "Leil. 3",
+      "postalCode": "5068",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_2",
-        "role": "Bartender",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": true,
-        "contract_path": "https://www.blablabla.no/example88472394513"
+        "semester": "2026-2",
+        "roleId": 1,
+        "roleName": "Styret",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/sofie-brekke-2026-2.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2024-1",
+        "roleId": 4,
+        "roleName": "SoMe",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/sofie-brekke-2024-1.pdf",
+        "endedOn": null
       }
     ],
-    "points": 24,
-    "dugnads": ["2026_2", "2025_1"],
-    "next_of_kin_full_name": "Martin Brekke",
-    "next_of_kin_phone_number": "+47 000 01 013"
+    "dugnads": ["2026-2", "2024-1"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000014",
-    "full_name": "Amina Hussein",
+    "name": "Amina Hussein",
     "email": "amina.hussein@example.com",
-    "phone_number": "+47 000 00 014",
-    "address_line_1": "Nordåsveien 58",
-    "address_line_2": null,
-    "postal_code": "5235",
-    "city": "Bergen",
-    "date_of_birth": "1992-03-28",
+    "phone": "+47 000 00 014",
+    "nextOfKin": {
+      "name": "Yusuf Hussein",
+      "phone": "+47 000 01 014"
+    },
+    "points": 12,
+    "extended": {
+      "dateOfBirth": "1992-03-28",
+      "addressLine1": "Nordåsveien 58",
+      "addressLine2": null,
+      "postalCode": "5235",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_2",
-        "role": "Foto",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": true,
-        "contract_path": null
+        "semester": "2026-1",
+        "roleId": 8,
+        "roleName": "Foto",
+        "isCallAttendant": true,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/amina-hussein-2026-1.pdf",
+        "endedOn": "2026-04-01"
       },
       {
-        "period": "2023_1",
-        "role": "Artistvert",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2025-1",
+        "roleId": 12,
+        "roleName": "Plakat",
+        "isCallAttendant": true,
+        "team": null,
+        "isTeamLeader": true,
+        "contractLink": "https://example.com/contracts/amina-hussein-2025-1.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2024-1",
+        "roleId": 11,
+        "roleName": "Design",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/amina-hussein-2024-1.pdf",
+        "endedOn": null
       }
     ],
-    "points": 12,
-    "dugnads": ["2025_2"],
-    "next_of_kin_full_name": "Yusuf Hussein",
-    "next_of_kin_phone_number": "+47 000 01 014"
+    "dugnads": ["2026-1", "2024-1"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000015",
-    "full_name": "Ida Fjeld",
+    "name": "Ida Fjeld",
     "email": "ida.fjeld@example.com",
-    "phone_number": "+47 000 00 015",
-    "address_line_1": "Vestre Torggate 4",
-    "address_line_2": "3. etg.",
-    "postal_code": "5015",
-    "city": "Bergen",
-    "date_of_birth": "1987-09-14",
+    "phone": "+47 000 00 015",
+    "nextOfKin": {
+      "name": "Hilde Fjeld",
+      "phone": "+47 000 01 015"
+    },
+    "points": 36,
+    "extended": {
+      "dateOfBirth": "1987-09-14",
+      "addressLine1": "Vestre Torggate 4",
+      "addressLine2": "3. etg.",
+      "postalCode": "5015",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_1",
-        "role": "SoMe",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2026-2",
+        "roleId": 8,
+        "roleName": "Foto",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": true,
+        "contractLink": "https://example.com/contracts/ida-fjeld-2026-2.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2025-2",
+        "roleId": 7,
+        "roleName": "DJ",
+        "isCallAttendant": true,
+        "team": 2,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/ida-fjeld-2025-2.pdf",
+        "endedOn": null
       }
     ],
-    "points": 36,
-    "dugnads": [],
-    "next_of_kin_full_name": null,
-    "next_of_kin_phone_number": null
+    "dugnads": ["2025-2"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000016",
-    "full_name": "Piotr Nowak",
+    "name": "Piotr Nowak",
     "email": "piotr.nowak@example.com",
-    "phone_number": "+47 000 00 016",
-    "address_line_1": "Møllendalsveien 21",
-    "address_line_2": null,
-    "postal_code": "5009",
-    "city": "Bergen",
-    "date_of_birth": "1989-12-05",
+    "phone": "+47 000 00 016",
+    "nextOfKin": {
+      "name": "Anna Nowak",
+      "phone": "+47 000 01 016"
+    },
+    "points": 5,
+    "extended": {
+      "dateOfBirth": "1989-12-05",
+      "addressLine1": "Møllendalsveien 21",
+      "addressLine2": null,
+      "postalCode": "5009",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_2",
-        "role": "Design",
-        "is_team_leader": false,
-        "is_call_attendant": true,
-        "active_contract": true,
-        "contract_path": "https://www.blablabla.no/example90697945598"
+        "semester": "2026-2",
+        "roleId": 2,
+        "roleName": "Bartender",
+        "isCallAttendant": true,
+        "team": 3,
+        "isTeamLeader": true,
+        "contractLink": "https://example.com/contracts/piotr-nowak-2026-2.pdf",
+        "endedOn": null
       },
       {
-        "period": "2026_1",
-        "role": "Bartender",
-        "is_team_leader": false,
-        "is_call_attendant": true,
-        "active_contract": false,
-        "contract_path": null
-      },
-      {
-        "period": "2025_2",
-        "role": "Vert",
-        "is_team_leader": false,
-        "is_call_attendant": true,
-        "active_contract": false,
-        "contract_path": "https://www.blablabla.no/example90697945598"
+        "semester": "2025-1",
+        "roleId": 14,
+        "roleName": "Materialforvalter",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/piotr-nowak-2025-1.pdf",
+        "endedOn": null
       }
     ],
-    "points": 5,
-    "dugnads": ["2025_1", "2024_2"],
-    "next_of_kin_full_name": "Anna Nowak",
-    "next_of_kin_phone_number": "+47 000 01 016"
+    "dugnads": ["2026-2", "2025-1"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000017",
-    "full_name": "Thea Bakke",
+    "name": "Thea Bakke",
     "email": "thea.bakke@example.com",
-    "phone_number": "+47 000 00 017",
-    "address_line_1": "Lilleveien 10",
-    "address_line_2": null,
-    "postal_code": "5164",
-    "city": "Bergen",
-    "date_of_birth": "2000-07-22",
+    "phone": "+47 000 00 017",
+    "nextOfKin": {
+      "name": "Gunnar Bakke",
+      "phone": "+47 000 01 017"
+    },
+    "points": 48,
+    "extended": {
+      "dateOfBirth": "2000-07-22",
+      "addressLine1": "Lilleveien 10",
+      "addressLine2": null,
+      "postalCode": "5164",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_2",
-        "role": "Booking",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": true,
-        "contract_path": "https://www.blablabla.no/example21663196818"
+        "semester": "2024-2",
+        "roleId": 11,
+        "roleName": "Design",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/thea-bakke-2024-2.pdf",
+        "endedOn": "2024-09-30"
       },
       {
-        "period": "2024_1",
-        "role": "Redaksjon",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2023-1",
+        "roleId": 4,
+        "roleName": "SoMe",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/thea-bakke-2023-1.pdf",
+        "endedOn": null
       }
     ],
-    "points": 48,
-    "dugnads": ["2025_2", "2024_1"],
-    "next_of_kin_full_name": "Gunnar Bakke",
-    "next_of_kin_phone_number": "+47 000 01 017"
+    "dugnads": ["2023-1"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000018",
-    "full_name": "Mathias Kvam",
+    "name": "Mathias Kvam",
     "email": "mathias.kvam@example.com",
-    "phone_number": "+47 000 00 018",
-    "address_line_1": "Åsane Terrasse 9",
-    "address_line_2": null,
-    "postal_code": "5116",
-    "city": "Bergen",
-    "date_of_birth": "1994-11-30",
+    "phone": "+47 000 00 018",
+    "nextOfKin": {
+      "name": "Grete Kvam",
+      "phone": "+47 000 01 018"
+    },
+    "points": 15,
+    "extended": {
+      "dateOfBirth": "1994-11-30",
+      "addressLine1": "Åsane Terrasse 9",
+      "addressLine2": null,
+      "postalCode": "5116",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_2",
-        "role": "IT-utvikler",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": true,
-        "contract_path": null
+        "semester": "2026-2",
+        "roleId": 7,
+        "roleName": "DJ",
+        "isCallAttendant": false,
+        "team": 1,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/mathias-kvam-2026-2.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2025-1",
+        "roleId": 4,
+        "roleName": "SoMe",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/mathias-kvam-2025-1.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2023-1",
+        "roleId": 14,
+        "roleName": "Materialforvalter",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/mathias-kvam-2023-1.pdf",
+        "endedOn": null
       }
     ],
-    "points": 15,
-    "dugnads": ["2024_1"],
-    "next_of_kin_full_name": null,
-    "next_of_kin_phone_number": null
+    "dugnads": ["2026-2"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000019",
-    "full_name": "Hedda Os",
+    "name": "Hedda Os",
     "email": "hedda.os@example.com",
-    "phone_number": "+47 000 00 019",
-    "address_line_1": "Sjøgaten 15",
-    "address_line_2": "Leil. 8",
-    "postal_code": "5004",
-    "city": "Bergen",
-    "date_of_birth": "2002-04-09",
+    "phone": "+47 000 00 019",
+    "nextOfKin": {
+      "name": "Tone Os",
+      "phone": "+47 000 01 019"
+    },
+    "points": 27,
+    "extended": {
+      "dateOfBirth": "2002-04-09",
+      "addressLine1": "Sjøgaten 15",
+      "addressLine2": "Leil. 8",
+      "postalCode": "5004",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_2",
-        "role": "Plakat",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": true,
-        "contract_path": "https://www.blablabla.no/example86859207781"
+        "semester": "2026-2",
+        "roleId": 1,
+        "roleName": "Styret",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/hedda-os-2026-2.pdf",
+        "endedOn": null
       },
       {
-        "period": "2023_2",
-        "role": "SoMe",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2024-1",
+        "roleId": 13,
+        "roleName": "Redaksjon",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/hedda-os-2024-1.pdf",
+        "endedOn": null
       }
     ],
-    "points": 27,
-    "dugnads": ["2024_1"],
-    "next_of_kin_full_name": "Tone Os",
-    "next_of_kin_phone_number": "+47 000 01 019"
+    "dugnads": ["2026-2", "2024-1"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000020",
-    "full_name": "Leif Tveit",
+    "name": "Leif Tveit",
     "email": "leif.tveit@example.com",
-    "phone_number": "+47 000 00 020",
-    "address_line_1": "Tveitevegen 33",
-    "address_line_2": null,
-    "postal_code": "5251",
-    "city": "Bergen",
-    "date_of_birth": "1965-02-17",
+    "phone": "+47 000 00 020",
+    "nextOfKin": {
+      "name": "Randi Tveit",
+      "phone": "+47 000 01 020"
+    },
+    "points": 3,
+    "extended": {
+      "dateOfBirth": "1965-02-17",
+      "addressLine1": "Tveitevegen 33",
+      "addressLine2": null,
+      "postalCode": "5251",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_2",
-        "role": "Foto",
-        "is_team_leader": true,
-        "is_call_attendant": true,
-        "active_contract": true,
-        "contract_path": "https://www.blablabla.no/example48081414916"
+        "semester": "2026-2",
+        "roleId": 5,
+        "roleName": "Booking",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/leif-tveit-2026-2.pdf",
+        "endedOn": null
       },
       {
-        "period": "2026_1",
-        "role": "Foto",
-        "is_team_leader": false,
-        "is_call_attendant": true,
-        "active_contract": true,
-        "contract_path": "https://www.blablabla.no/example48081414916"
+        "semester": "2025-1",
+        "roleId": 6,
+        "roleName": "Artistvert",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/leif-tveit-2025-1.pdf",
+        "endedOn": null
       }
     ],
-    "points": 3,
-    "dugnads": ["2026_2", "2024_2"],
-    "next_of_kin_full_name": "Randi Tveit",
-    "next_of_kin_phone_number": "+47 000 01 020"
+    "dugnads": ["2025-1"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000021",
-    "full_name": "Aksel Austrheim",
+    "name": "Aksel Austrheim",
     "email": "aksel.austrheim@example.com",
-    "phone_number": "+47 000 00 021",
-    "address_line_1": "Skogstien 57B",
-    "address_line_2": null,
-    "postal_code": "5003",
-    "city": "Bergen",
-    "date_of_birth": "1996-12-05",
+    "phone": "+47 000 00 021",
+    "nextOfKin": {
+      "name": "Randi Austrheim",
+      "phone": "+47 000 01 021"
+    },
+    "points": 3,
+    "extended": {
+      "dateOfBirth": "1996-12-05",
+      "addressLine1": "Skogstien 57B",
+      "addressLine2": null,
+      "postalCode": "5003",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_2",
-        "role": "SoMe",
-        "is_team_leader": false,
-        "is_call_attendant": true,
-        "active_contract": true,
-        "contract_path": "https://www.blablabla.no/example91365621579"
+        "semester": "2026-2",
+        "roleId": 10,
+        "roleName": "Catering",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": true,
+        "contractLink": "https://example.com/contracts/aksel-austrheim-2026-2.pdf",
+        "endedOn": null
       },
       {
-        "period": "2025_1",
-        "role": "Bartender",
-        "is_team_leader": false,
-        "is_call_attendant": true,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2025-2",
+        "roleId": 2,
+        "roleName": "Bartender",
+        "isCallAttendant": true,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/aksel-austrheim-2025-2.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2025-1",
+        "roleId": 9,
+        "roleName": "Stagecrew",
+        "isCallAttendant": true,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/aksel-austrheim-2025-1.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2023-2",
+        "roleId": 10,
+        "roleName": "Catering",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/aksel-austrheim-2023-2.pdf",
+        "endedOn": null
       }
     ],
-    "points": 3,
-    "dugnads": ["2026_1", "2025_1"],
-    "next_of_kin_full_name": "Randi Austrheim",
-    "next_of_kin_phone_number": "+47 000 01 021"
+    "dugnads": ["2025-2"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000022",
-    "full_name": "Brage Brun",
+    "name": "Brage Brun",
     "email": "brage.brun@example.com",
-    "phone_number": "+47 000 00 022",
-    "address_line_1": "Lyngbakken 17",
-    "address_line_2": "Leil. 15",
-    "postal_code": "5013",
-    "city": "Bergen",
-    "date_of_birth": "2005-09-22",
+    "phone": "+47 000 00 022",
+    "nextOfKin": {
+      "name": "Liv Brun",
+      "phone": "+47 000 01 022"
+    },
+    "points": 53,
+    "extended": {
+      "dateOfBirth": "2005-09-22",
+      "addressLine1": "Lyngbakken 17",
+      "addressLine2": "Leil. 15",
+      "postalCode": "5013",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_2",
-        "role": "Booking",
-        "is_team_leader": true,
-        "is_call_attendant": false,
-        "active_contract": true,
-        "contract_path": null
+        "semester": "2026-2",
+        "roleId": 1,
+        "roleName": "Styret",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/brage-brun-2026-2.pdf",
+        "endedOn": null
       },
       {
-        "period": "2024_1",
-        "role": "Redaksjon",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2025-2",
+        "roleId": 8,
+        "roleName": "Foto",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/brage-brun-2025-2.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2025-1",
+        "roleId": 12,
+        "roleName": "Plakat",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/brage-brun-2025-1.pdf",
+        "endedOn": null
       }
     ],
-    "points": 53,
-    "dugnads": [],
-    "next_of_kin_full_name": "Liv Brun",
-    "next_of_kin_phone_number": "+47 000 01 022"
+    "dugnads": ["2025-2"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000023",
-    "full_name": "Camilla Dyrnes",
+    "name": "Camilla Dyrnes",
     "email": "camilla.dyrnes@example.com",
-    "phone_number": "+47 000 00 023",
-    "address_line_1": "Lyngbakken 27",
-    "address_line_2": null,
-    "postal_code": "5058",
-    "city": "Bergen",
-    "date_of_birth": "2003-06-08",
+    "phone": "+47 000 00 023",
+    "nextOfKin": {
+      "name": "Kari Dyrnes",
+      "phone": "+47 000 01 023"
+    },
+    "points": 47,
+    "extended": {
+      "dateOfBirth": "2003-06-08",
+      "addressLine1": "Lyngbakken 27",
+      "addressLine2": null,
+      "postalCode": "5058",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_2",
-        "role": "Vert",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": true,
-        "contract_path": "https://www.blablabla.no/example08692622178"
+        "semester": "2026-2",
+        "roleId": 2,
+        "roleName": "Bartender",
+        "isCallAttendant": false,
+        "team": 2,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/camilla-dyrnes-2026-2.pdf",
+        "endedOn": null
       },
       {
-        "period": "2026_1",
-        "role": "Materialforvalter",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": null
-      },
-      {
-        "period": "2023_2",
-        "role": "Stagecrew",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": "https://www.blablabla.no/example08692622178"
+        "semester": "2023-2",
+        "roleId": 5,
+        "roleName": "Booking",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/camilla-dyrnes-2023-2.pdf",
+        "endedOn": null
       }
     ],
-    "points": 47,
-    "dugnads": ["2026_2", "2024_1"],
-    "next_of_kin_full_name": "Kari Dyrnes",
-    "next_of_kin_phone_number": "+47 000 01 023"
+    "dugnads": ["2026-2", "2023-2"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000024",
-    "full_name": "Dina Ellingsen",
+    "name": "Dina Ellingsen",
     "email": "dina.ellingsen@example.com",
-    "phone_number": "+47 000 00 024",
-    "address_line_1": "Furuveien 20",
-    "address_line_2": null,
-    "postal_code": "5116",
-    "city": "Bergen",
-    "date_of_birth": "2005-03-19",
+    "phone": "+47 000 00 024",
+    "nextOfKin": {
+      "name": "Svein Ellingsen",
+      "phone": "+47 000 01 024"
+    },
+    "points": 13,
+    "extended": {
+      "dateOfBirth": "2005-03-19",
+      "addressLine1": "Furuveien 20",
+      "addressLine2": null,
+      "postalCode": "5116",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_2",
-        "role": "Stagecrew",
-        "is_team_leader": true,
-        "is_call_attendant": true,
-        "active_contract": true,
-        "contract_path": "https://www.blablabla.no/example21868891898"
+        "semester": "2026-1",
+        "roleId": 13,
+        "roleName": "Redaksjon",
+        "isCallAttendant": true,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/dina-ellingsen-2026-1.pdf",
+        "endedOn": null
       },
       {
-        "period": "2024_2",
-        "role": "Plakat",
-        "is_team_leader": false,
-        "is_call_attendant": true,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2025-1",
+        "roleId": 14,
+        "roleName": "Materialforvalter",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/dina-ellingsen-2025-1.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2023-1",
+        "roleId": 11,
+        "roleName": "Design",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/dina-ellingsen-2023-1.pdf",
+        "endedOn": null
       }
     ],
-    "points": 13,
-    "dugnads": ["2026_2", "2024_2", "2024_1"],
-    "next_of_kin_full_name": "Svein Ellingsen",
-    "next_of_kin_phone_number": "+47 000 01 024"
+    "dugnads": ["2026-1", "2023-1"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000025",
-    "full_name": "Eskil Fosse",
+    "name": "Eskil Fosse",
     "email": "eskil.fosse@example.com",
-    "phone_number": "+47 000 00 025",
-    "address_line_1": "Lyngbakken 11",
-    "address_line_2": null,
-    "postal_code": "5251",
-    "city": "Bergen",
-    "date_of_birth": "1980-02-15",
+    "phone": "+47 000 00 025",
+    "nextOfKin": {
+      "name": "Hilde Fosse",
+      "phone": "+47 000 01 025"
+    },
+    "points": 39,
+    "extended": {
+      "dateOfBirth": "1980-02-15",
+      "addressLine1": "Lyngbakken 11",
+      "addressLine2": null,
+      "postalCode": "5251",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_2",
-        "role": "Styret",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": true,
-        "contract_path": "https://www.blablabla.no/example04256235501"
+        "semester": "2026-2",
+        "roleId": 5,
+        "roleName": "Booking",
+        "isCallAttendant": true,
+        "team": null,
+        "isTeamLeader": true,
+        "contractLink": "https://example.com/contracts/eskil-fosse-2026-2.pdf",
+        "endedOn": null
       },
       {
-        "period": "2024_2",
-        "role": "Foto",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2025-1",
+        "roleId": 9,
+        "roleName": "Stagecrew",
+        "isCallAttendant": true,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/eskil-fosse-2025-1.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2023-1",
+        "roleId": 11,
+        "roleName": "Design",
+        "isCallAttendant": true,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/eskil-fosse-2023-1.pdf",
+        "endedOn": null
       }
     ],
-    "points": 39,
-    "dugnads": ["2026_2"],
-    "next_of_kin_full_name": "Hilde Fosse",
-    "next_of_kin_phone_number": "+47 000 01 025"
+    "dugnads": ["2026-2"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000026",
-    "full_name": "Fanny Gjerde",
+    "name": "Fanny Gjerde",
     "email": "fanny.gjerde@example.com",
-    "phone_number": "+47 000 00 026",
-    "address_line_1": "Hagebakken 41",
-    "address_line_2": "2. etg.",
-    "postal_code": "5116",
-    "city": "Bergen",
-    "date_of_birth": "1989-09-19",
+    "phone": "+47 000 00 026",
+    "nextOfKin": {
+      "name": "Ola Gjerde",
+      "phone": "+47 000 01 026"
+    },
+    "points": 50,
+    "extended": {
+      "dateOfBirth": "1989-09-19",
+      "addressLine1": "Hagebakken 41",
+      "addressLine2": "2. etg.",
+      "postalCode": "5116",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2025_1",
-        "role": "Foto",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2026-2",
+        "roleId": 9,
+        "roleName": "Stagecrew",
+        "isCallAttendant": true,
+        "team": null,
+        "isTeamLeader": true,
+        "contractLink": "https://example.com/contracts/fanny-gjerde-2026-2.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2025-1",
+        "roleId": 14,
+        "roleName": "Materialforvalter",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/fanny-gjerde-2025-1.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2023-1",
+        "roleId": 10,
+        "roleName": "Catering",
+        "isCallAttendant": true,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/fanny-gjerde-2023-1.pdf",
+        "endedOn": null
       }
     ],
-    "points": 50,
-    "dugnads": [],
-    "next_of_kin_full_name": "Ola Gjerde",
-    "next_of_kin_phone_number": "+47 000 01 026"
+    "dugnads": ["2025-1"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000027",
-    "full_name": "Gaute Helland",
+    "name": "Gaute Helland",
     "email": "gaute.helland@example.com",
-    "phone_number": "+47 000 00 027",
-    "address_line_1": "Torgveien 47B",
-    "address_line_2": "3. etg.",
-    "postal_code": "5011",
-    "city": "Bergen",
-    "date_of_birth": "2006-12-14",
+    "phone": "+47 000 00 027",
+    "nextOfKin": {
+      "name": "Svein Helland",
+      "phone": "+47 000 01 027"
+    },
+    "points": 12,
+    "extended": {
+      "dateOfBirth": "2006-12-14",
+      "addressLine1": "Torgveien 47B",
+      "addressLine2": "3. etg.",
+      "postalCode": "5011",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_2",
-        "role": "Artistvert",
-        "is_team_leader": true,
-        "is_call_attendant": false,
-        "active_contract": true,
-        "contract_path": null
-      },
-      {
-        "period": "2025_1",
-        "role": "Catering",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2026-2",
+        "roleId": 12,
+        "roleName": "Plakat",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/gaute-helland-2026-2.pdf",
+        "endedOn": null
       }
     ],
-    "points": 12,
-    "dugnads": ["2026_2"],
-    "next_of_kin_full_name": null,
-    "next_of_kin_phone_number": null
+    "dugnads": ["2026-2"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000028",
-    "full_name": "Helene Iversen",
+    "name": "Helene Iversen",
     "email": "helene.iversen@example.com",
-    "phone_number": "+47 000 00 028",
-    "address_line_1": "Bjørkeveien 31",
-    "address_line_2": null,
-    "postal_code": "5032",
-    "city": "Bergen",
-    "date_of_birth": "1994-12-07",
+    "phone": "+47 000 00 028",
+    "nextOfKin": {
+      "name": "Kari Iversen",
+      "phone": "+47 000 01 028"
+    },
+    "points": 10,
+    "extended": {
+      "dateOfBirth": "1994-12-07",
+      "addressLine1": "Bjørkeveien 31",
+      "addressLine2": null,
+      "postalCode": "5032",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_1",
-        "role": "SoMe",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2026-2",
+        "roleId": 7,
+        "roleName": "DJ",
+        "isCallAttendant": true,
+        "team": 2,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/helene-iversen-2026-2.pdf",
+        "endedOn": null
       },
       {
-        "period": "2023_2",
-        "role": "Catering",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2025-1",
+        "roleId": 6,
+        "roleName": "Artistvert",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/helene-iversen-2025-1.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2023-1",
+        "roleId": 13,
+        "roleName": "Redaksjon",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/helene-iversen-2023-1.pdf",
+        "endedOn": null
       }
     ],
-    "points": 10,
-    "dugnads": ["2024_1"],
-    "next_of_kin_full_name": "Kari Iversen",
-    "next_of_kin_phone_number": "+47 000 01 028"
+    "dugnads": ["2026-2", "2023-1"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000029",
-    "full_name": "Isak Jacobsen",
+    "name": "Isak Jacobsen",
     "email": "isak.jacobsen@example.com",
-    "phone_number": "+47 000 00 029",
-    "address_line_1": "Skogstien 43",
-    "address_line_2": null,
-    "postal_code": "5015",
-    "city": "Bergen",
-    "date_of_birth": "2005-06-06",
+    "phone": "+47 000 00 029",
+    "nextOfKin": {
+      "name": "Ola Jacobsen",
+      "phone": "+47 000 01 029"
+    },
+    "points": 49,
+    "extended": {
+      "dateOfBirth": "2005-06-06",
+      "addressLine1": "Skogstien 43",
+      "addressLine2": null,
+      "postalCode": "5015",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_2",
-        "role": "Artistvert",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": true,
-        "contract_path": "https://www.blablabla.no/example86461677582"
+        "semester": "2026-2",
+        "roleId": 4,
+        "roleName": "SoMe",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": true,
+        "contractLink": "https://example.com/contracts/isak-jacobsen-2026-2.pdf",
+        "endedOn": null
       },
       {
-        "period": "2024_1",
-        "role": "SoMe",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2023-2",
+        "roleId": 11,
+        "roleName": "Design",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/isak-jacobsen-2023-2.pdf",
+        "endedOn": null
       }
     ],
-    "points": 49,
-    "dugnads": ["2025_2"],
-    "next_of_kin_full_name": "Ola Jacobsen",
-    "next_of_kin_phone_number": "+47 000 01 029"
+    "dugnads": ["2026-2", "2023-2"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000030",
-    "full_name": "Jenny Kleppe",
+    "name": "Jenny Kleppe",
     "email": "jenny.kleppe@example.com",
-    "phone_number": "+47 000 00 030",
-    "address_line_1": "Kirkeveien 27B",
-    "address_line_2": "3. etg.",
-    "postal_code": "5143",
-    "city": "Bergen",
-    "date_of_birth": "1989-05-17",
+    "phone": "+47 000 00 030",
+    "nextOfKin": {
+      "name": "Anne Kleppe",
+      "phone": "+47 000 01 030"
+    },
+    "points": 15,
+    "extended": {
+      "dateOfBirth": "1989-05-17",
+      "addressLine1": "Kirkeveien 27B",
+      "addressLine2": "3. etg.",
+      "postalCode": "5143",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_2",
-        "role": "Bartender",
-        "is_team_leader": false,
-        "is_call_attendant": true,
-        "active_contract": true,
-        "contract_path": "https://www.blablabla.no/example72026798919"
+        "semester": "2026-2",
+        "roleId": 13,
+        "roleName": "Redaksjon",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": true,
+        "contractLink": "https://example.com/contracts/jenny-kleppe-2026-2.pdf",
+        "endedOn": null
       },
       {
-        "period": "2024_1",
-        "role": "SoMe",
-        "is_team_leader": false,
-        "is_call_attendant": true,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2023-1",
+        "roleId": 14,
+        "roleName": "Materialforvalter",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/jenny-kleppe-2023-1.pdf",
+        "endedOn": null
       }
     ],
-    "points": 15,
-    "dugnads": ["2024_2", "2024_1"],
-    "next_of_kin_full_name": "Anne Kleppe",
-    "next_of_kin_phone_number": "+47 000 01 030"
+    "dugnads": ["2026-2"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000031",
-    "full_name": "Knut Lunde",
+    "name": "Knut Lunde",
     "email": "knut.lunde@example.com",
-    "phone_number": "+47 000 00 031",
-    "address_line_1": "Torgveien 26",
-    "address_line_2": null,
-    "postal_code": "5015",
-    "city": "Bergen",
-    "date_of_birth": "2000-03-10",
+    "phone": "+47 000 00 031",
+    "nextOfKin": {
+      "name": "Anne Lunde",
+      "phone": "+47 000 01 031"
+    },
+    "points": 48,
+    "extended": {
+      "dateOfBirth": "2000-03-10",
+      "addressLine1": "Torgveien 26",
+      "addressLine2": null,
+      "postalCode": "5015",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_2",
-        "role": "Materialforvalter",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": true,
-        "contract_path": "https://www.blablabla.no/example45393944037"
+        "semester": "2026-2",
+        "roleId": 1,
+        "roleName": "Styret",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/knut-lunde-2026-2.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2025-1",
+        "roleId": 8,
+        "roleName": "Foto",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/knut-lunde-2025-1.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2024-2",
+        "roleId": 9,
+        "roleName": "Stagecrew",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/knut-lunde-2024-2.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2024-1",
+        "roleId": 2,
+        "roleName": "Bartender",
+        "isCallAttendant": false,
+        "team": 3,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/knut-lunde-2024-1.pdf",
+        "endedOn": null
       }
     ],
-    "points": 48,
-    "dugnads": ["2026_2", "2024_1"],
-    "next_of_kin_full_name": "Anne Lunde",
-    "next_of_kin_phone_number": "+47 000 01 031"
+    "dugnads": ["2024-2", "2024-1"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000032",
-    "full_name": "Linnea Mjelde",
+    "name": "Linnea Mjelde",
     "email": "linnea.mjelde@example.com",
-    "phone_number": "+47 000 00 032",
-    "address_line_1": "Bjørkeveien 42B",
-    "address_line_2": null,
-    "postal_code": "5058",
-    "city": "Bergen",
-    "date_of_birth": "1996-12-02",
+    "phone": "+47 000 00 032",
+    "nextOfKin": {
+      "name": "Arne Mjelde",
+      "phone": "+47 000 01 032"
+    },
+    "points": 34,
+    "extended": {
+      "dateOfBirth": "1996-12-02",
+      "addressLine1": "Bjørkeveien 42B",
+      "addressLine2": null,
+      "postalCode": "5058",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_1",
-        "role": "Artistvert",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2026-1",
+        "roleId": 8,
+        "roleName": "Foto",
+        "isCallAttendant": true,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/linnea-mjelde-2026-1.pdf",
+        "endedOn": null
       },
       {
-        "period": "2024_2",
-        "role": "DJ",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2023-2",
+        "roleId": 15,
+        "roleName": "IT-utvikler",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/linnea-mjelde-2023-2.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2023-1",
+        "roleId": 13,
+        "roleName": "Redaksjon",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/linnea-mjelde-2023-1.pdf",
+        "endedOn": null
       }
     ],
-    "points": 34,
-    "dugnads": ["2025_1"],
-    "next_of_kin_full_name": "Arne Mjelde",
-    "next_of_kin_phone_number": "+47 000 01 032"
+    "dugnads": ["2026-1", "2023-2"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000033",
-    "full_name": "Mei Chen",
+    "name": "Mei Chen",
     "email": "mei.chen@example.com",
-    "phone_number": "+47 000 00 033",
-    "address_line_1": "Myrane 31",
-    "address_line_2": null,
-    "postal_code": "5235",
-    "city": "Bergen",
-    "date_of_birth": "1980-09-07",
+    "phone": "+47 000 00 033",
+    "nextOfKin": {
+      "name": "Hilde Chen",
+      "phone": "+47 000 01 033"
+    },
+    "points": 37,
+    "extended": {
+      "dateOfBirth": "1980-09-07",
+      "addressLine1": "Myrane 31",
+      "addressLine2": null,
+      "postalCode": "5235",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_2",
-        "role": "Styret",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": true,
-        "contract_path": "https://www.blablabla.no/example01519051595"
+        "semester": "2026-2",
+        "roleId": 6,
+        "roleName": "Artistvert",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": true,
+        "contractLink": "https://example.com/contracts/mei-chen-2026-2.pdf",
+        "endedOn": null
       },
       {
-        "period": "2023_2",
-        "role": "Plakat",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2026-1",
+        "roleId": 6,
+        "roleName": "Artistvert",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/mei-chen-2026-1.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2024-1",
+        "roleId": 9,
+        "roleName": "Stagecrew",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/mei-chen-2024-1.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2023-2",
+        "roleId": 10,
+        "roleName": "Catering",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/mei-chen-2023-2.pdf",
+        "endedOn": null
       }
     ],
-    "points": 37,
-    "dugnads": ["2025_2", "2024_2", "2024_1"],
-    "next_of_kin_full_name": null,
-    "next_of_kin_phone_number": null
+    "dugnads": ["2026-2", "2023-2"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000034",
-    "full_name": "Nina Nygård",
+    "name": "Nina Nygård",
     "email": "nina.nygard@example.com",
-    "phone_number": "+47 000 00 034",
-    "address_line_1": "Myrane 24",
-    "address_line_2": null,
-    "postal_code": "5011",
-    "city": "Bergen",
-    "date_of_birth": "1981-10-17",
+    "phone": "+47 000 00 034",
+    "nextOfKin": {
+      "name": "Arne Nygård",
+      "phone": "+47 000 01 034"
+    },
+    "points": 35,
+    "extended": {
+      "dateOfBirth": "1981-10-17",
+      "addressLine1": "Myrane 24",
+      "addressLine2": null,
+      "postalCode": "5011",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_2",
-        "role": "Vert",
-        "is_team_leader": true,
-        "is_call_attendant": false,
-        "active_contract": true,
-        "contract_path": "https://www.blablabla.no/example00821787406"
+        "semester": "2026-2",
+        "roleId": 1,
+        "roleName": "Styret",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/nina-nygard-2026-2.pdf",
+        "endedOn": null
       }
     ],
-    "points": 35,
-    "dugnads": ["2026_2", "2024_1"],
-    "next_of_kin_full_name": "Arne Nygård",
-    "next_of_kin_phone_number": "+47 000 01 034"
+    "dugnads": ["2026-2"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000035",
-    "full_name": "Olav Ohnstad",
+    "name": "Olav Ohnstad",
     "email": "olav.ohnstad@example.com",
-    "phone_number": "+47 000 00 035",
-    "address_line_1": "Skogstien 2",
-    "address_line_2": null,
-    "postal_code": "5011",
-    "city": "Bergen",
-    "date_of_birth": "1985-03-19",
+    "phone": "+47 000 00 035",
+    "nextOfKin": {
+      "name": "Anne Ohnstad",
+      "phone": "+47 000 01 035"
+    },
+    "points": 36,
+    "extended": {
+      "dateOfBirth": "1985-03-19",
+      "addressLine1": "Skogstien 2",
+      "addressLine2": null,
+      "postalCode": "5011",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_2",
-        "role": "DJ",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": true,
-        "contract_path": "https://www.blablabla.no/example67333156340"
+        "semester": "2024-2",
+        "roleId": 7,
+        "roleName": "DJ",
+        "isCallAttendant": true,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/olav-ohnstad-2024-2.pdf",
+        "endedOn": null
       },
       {
-        "period": "2025_2",
-        "role": "Artistvert",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2024-1",
+        "roleId": 3,
+        "roleName": "Vert",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/olav-ohnstad-2024-1.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2023-1",
+        "roleId": 6,
+        "roleName": "Artistvert",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/olav-ohnstad-2023-1.pdf",
+        "endedOn": null
       }
     ],
-    "points": 36,
-    "dugnads": ["2024_2"],
-    "next_of_kin_full_name": "Anne Ohnstad",
-    "next_of_kin_phone_number": "+47 000 01 035"
+    "dugnads": ["2024-2", "2024-1", "2023-1"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000036",
-    "full_name": "Kofi Mensah",
+    "name": "Kofi Mensah",
     "email": "kofi.mensah@example.com",
-    "phone_number": "+47 000 00 036",
-    "address_line_1": "Hagebakken 3",
-    "address_line_2": "H0206",
-    "postal_code": "5037",
-    "city": "Bergen",
-    "date_of_birth": "1980-08-04",
+    "phone": "+47 000 00 036",
+    "nextOfKin": {
+      "name": "Svein Mensah",
+      "phone": "+47 000 01 036"
+    },
+    "points": 15,
+    "extended": {
+      "dateOfBirth": "1980-08-04",
+      "addressLine1": "Hagebakken 3",
+      "addressLine2": "H0206",
+      "postalCode": "5037",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_2",
-        "role": "Styret",
-        "is_team_leader": false,
-        "is_call_attendant": true,
-        "active_contract": true,
-        "contract_path": "https://www.blablabla.no/example22220096377"
+        "semester": "2026-2",
+        "roleId": 11,
+        "roleName": "Design",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/kofi-mensah-2026-2.pdf",
+        "endedOn": null
       },
       {
-        "period": "2026_1",
-        "role": "Styret",
-        "is_team_leader": false,
-        "is_call_attendant": true,
-        "active_contract": true,
-        "contract_path": "https://www.blablabla.no/example22220096377"
+        "semester": "2023-2",
+        "roleId": 13,
+        "roleName": "Redaksjon",
+        "isCallAttendant": true,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/kofi-mensah-2023-2.pdf",
+        "endedOn": null
       }
     ],
-    "points": 15,
-    "dugnads": ["2024_2", "2024_1"],
-    "next_of_kin_full_name": "Svein Mensah",
-    "next_of_kin_phone_number": "+47 000 01 036"
+    "dugnads": ["2026-2", "2023-2"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000037",
-    "full_name": "Rasmus Risa",
+    "name": "Rasmus Risa",
     "email": "rasmus.risa@example.com",
-    "phone_number": "+47 000 00 037",
-    "address_line_1": "Skogstien 59B",
-    "address_line_2": null,
-    "postal_code": "5032",
-    "city": "Bergen",
-    "date_of_birth": "1994-10-26",
+    "phone": "+47 000 00 037",
+    "nextOfKin": {
+      "name": "Tor Risa",
+      "phone": "+47 000 01 037"
+    },
+    "points": 24,
+    "extended": {
+      "dateOfBirth": "1994-10-26",
+      "addressLine1": "Skogstien 59B",
+      "addressLine2": null,
+      "postalCode": "5032",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_2",
-        "role": "Redaksjon",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": true,
-        "contract_path": "https://www.blablabla.no/example31233962327"
+        "semester": "2026-2",
+        "roleId": 8,
+        "roleName": "Foto",
+        "isCallAttendant": true,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/rasmus-risa-2026-2.pdf",
+        "endedOn": null
       },
       {
-        "period": "2026_1",
-        "role": "Redaksjon",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": true,
-        "contract_path": "https://www.blablabla.no/example31233962327"
-      },
-      {
-        "period": "2025_1",
-        "role": "Plakat",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2025-2",
+        "roleId": 8,
+        "roleName": "Foto",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/rasmus-risa-2025-2.pdf",
+        "endedOn": null
       }
     ],
-    "points": 24,
-    "dugnads": ["2025_2"],
-    "next_of_kin_full_name": "Tor Risa",
-    "next_of_kin_phone_number": "+47 000 01 037"
+    "dugnads": ["2025-2"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000038",
-    "full_name": "Silje Sævik",
+    "name": "Silje Sævik",
     "email": "silje.saevik@example.com",
-    "phone_number": "+47 000 00 038",
-    "address_line_1": "Nattlandsveien 29B",
-    "address_line_2": null,
-    "postal_code": "5003",
-    "city": "Bergen",
-    "date_of_birth": "1986-07-27",
+    "phone": "+47 000 00 038",
+    "nextOfKin": {
+      "name": "Per Sævik",
+      "phone": "+47 000 01 038"
+    },
+    "points": 23,
+    "extended": {
+      "dateOfBirth": "1986-07-27",
+      "addressLine1": "Nattlandsveien 29B",
+      "addressLine2": null,
+      "postalCode": "5003",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_2",
-        "role": "Design",
-        "is_team_leader": true,
-        "is_call_attendant": false,
-        "active_contract": true,
-        "contract_path": "https://www.blablabla.no/example53086594774"
+        "semester": "2026-1",
+        "roleId": 13,
+        "roleName": "Redaksjon",
+        "isCallAttendant": true,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/silje-saevik-2026-1.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2025-1",
+        "roleId": 9,
+        "roleName": "Stagecrew",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/silje-saevik-2025-1.pdf",
+        "endedOn": null
       }
     ],
-    "points": 23,
-    "dugnads": [],
-    "next_of_kin_full_name": null,
-    "next_of_kin_phone_number": null
+    "dugnads": ["2026-1"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000039",
-    "full_name": "Lucia Romero",
+    "name": "Lucia Romero",
     "email": "lucia.romero@example.com",
-    "phone_number": "+47 000 00 039",
-    "address_line_1": "Solbakken 60B",
-    "address_line_2": null,
-    "postal_code": "5081",
-    "city": "Bergen",
-    "date_of_birth": "1981-09-25",
+    "phone": "+47 000 00 039",
+    "nextOfKin": {
+      "name": "Arne Romero",
+      "phone": "+47 000 01 039"
+    },
+    "points": 13,
+    "extended": {
+      "dateOfBirth": "1981-09-25",
+      "addressLine1": "Solbakken 60B",
+      "addressLine2": null,
+      "postalCode": "5081",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2026_2",
-        "role": "Redaksjon",
-        "is_team_leader": true,
-        "is_call_attendant": false,
-        "active_contract": true,
-        "contract_path": "https://www.blablabla.no/example99226455436"
+        "semester": "2026-2",
+        "roleId": 14,
+        "roleName": "Materialforvalter",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/lucia-romero-2026-2.pdf",
+        "endedOn": null
       },
       {
-        "period": "2025_1",
-        "role": "Booking",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2023-1",
+        "roleId": 4,
+        "roleName": "SoMe",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/lucia-romero-2023-1.pdf",
+        "endedOn": null
       }
     ],
-    "points": 13,
-    "dugnads": ["2026_2", "2025_1"],
-    "next_of_kin_full_name": "Arne Romero",
-    "next_of_kin_phone_number": "+47 000 01 039"
+    "dugnads": ["2026-2", "2023-1"]
   },
   {
     "id": "00000000-0000-4000-8000-000000000040",
-    "full_name": "Vilde Ulvik",
+    "name": "Vilde Ulvik",
     "email": "vilde.ulvik@example.com",
-    "phone_number": "+47 000 00 040",
-    "address_line_1": "Furuveien 22B",
-    "address_line_2": "3. etg.",
-    "postal_code": "5251",
-    "city": "Bergen",
-    "date_of_birth": "2005-06-01",
+    "phone": "+47 000 00 040",
+    "nextOfKin": {
+      "name": "Arne Ulvik",
+      "phone": "+47 000 01 040"
+    },
+    "points": 13,
+    "extended": {
+      "dateOfBirth": "2005-06-01",
+      "addressLine1": "Furuveien 22B",
+      "addressLine2": "3. etg.",
+      "postalCode": "5251",
+      "city": "Bergen"
+    },
     "roles": [
       {
-        "period": "2025_1",
-        "role": "Booking",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": null
-      },
-      {
-        "period": "2024_1",
-        "role": "Foto",
-        "is_team_leader": false,
-        "is_call_attendant": false,
-        "active_contract": false,
-        "contract_path": null
+        "semester": "2024-2",
+        "roleId": 11,
+        "roleName": "Design",
+        "isCallAttendant": true,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/vilde-ulvik-2024-2.pdf",
+        "endedOn": "2024-11-08"
       }
     ],
-    "points": 13,
-    "dugnads": ["2025_1", "2024_1"],
-    "next_of_kin_full_name": "Arne Ulvik",
-    "next_of_kin_phone_number": "+47 000 01 040"
+    "dugnads": []
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000041",
+    "name": "Tuva Aasen",
+    "email": "tuva.aasen@example.com",
+    "phone": "+47 000 00 041",
+    "nextOfKin": {
+      "name": "Tor Aasen",
+      "phone": "+47 000 01 041"
+    },
+    "points": 1,
+    "extended": {
+      "dateOfBirth": "1982-08-01",
+      "addressLine1": "Lyngbakken 19",
+      "addressLine2": null,
+      "postalCode": "5011",
+      "city": "Bergen"
+    },
+    "roles": [
+      {
+        "semester": "2024-2",
+        "roleId": 4,
+        "roleName": "SoMe",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/tuva-aasen-2024-2.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2023-1",
+        "roleId": 14,
+        "roleName": "Materialforvalter",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/tuva-aasen-2023-1.pdf",
+        "endedOn": null
+      }
+    ],
+    "dugnads": ["2024-2"]
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000042",
+    "name": "Emil Berntsen",
+    "email": "emil.berntsen@example.com",
+    "phone": "+47 000 00 042",
+    "nextOfKin": {
+      "name": "Jan Berntsen",
+      "phone": "+47 000 01 042"
+    },
+    "points": 41,
+    "extended": {
+      "dateOfBirth": "1981-10-03",
+      "addressLine1": "Solbakken 18",
+      "addressLine2": null,
+      "postalCode": "5013",
+      "city": "Bergen"
+    },
+    "roles": [
+      {
+        "semester": "2026-2",
+        "roleId": 10,
+        "roleName": "Catering",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/emil-berntsen-2026-2.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2026-1",
+        "roleId": 1,
+        "roleName": "Styret",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/emil-berntsen-2026-1.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2024-2",
+        "roleId": 6,
+        "roleName": "Artistvert",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/emil-berntsen-2024-2.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2023-1",
+        "roleId": 11,
+        "roleName": "Design",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/emil-berntsen-2023-1.pdf",
+        "endedOn": null
+      }
+    ],
+    "dugnads": ["2026-1"]
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000043",
+    "name": "Hanna Vold",
+    "email": "hanna.vold@example.com",
+    "phone": "+47 000 00 043",
+    "nextOfKin": {
+      "name": "Jan Vold",
+      "phone": "+47 000 01 043"
+    },
+    "points": 27,
+    "extended": {
+      "dateOfBirth": "1982-10-14",
+      "addressLine1": "Solbakken 45",
+      "addressLine2": "Leil. 4",
+      "postalCode": "5006",
+      "city": "Bergen"
+    },
+    "roles": [
+      {
+        "semester": "2025-1",
+        "roleId": 1,
+        "roleName": "Styret",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/hanna-vold-2025-1.pdf",
+        "endedOn": null
+      }
+    ],
+    "dugnads": ["2025-1"]
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000044",
+    "name": "Ravi Patel",
+    "email": "ravi.patel@example.com",
+    "phone": "+47 000 00 044",
+    "nextOfKin": {
+      "name": "Kari Patel",
+      "phone": "+47 000 01 044"
+    },
+    "points": 20,
+    "extended": {
+      "dateOfBirth": "1988-06-25",
+      "addressLine1": "Torgveien 21",
+      "addressLine2": "2. etg.",
+      "postalCode": "5011",
+      "city": "Bergen"
+    },
+    "roles": [
+      {
+        "semester": "2026-2",
+        "roleId": 13,
+        "roleName": "Redaksjon",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/ravi-patel-2026-2.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2026-1",
+        "roleId": 14,
+        "roleName": "Materialforvalter",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/ravi-patel-2026-1.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2025-2",
+        "roleId": 13,
+        "roleName": "Redaksjon",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": true,
+        "contractLink": "https://example.com/contracts/ravi-patel-2025-2.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2025-1",
+        "roleId": 7,
+        "roleName": "DJ",
+        "isCallAttendant": true,
+        "team": 3,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/ravi-patel-2025-1.pdf",
+        "endedOn": null
+      }
+    ],
+    "dugnads": ["2026-2", "2025-1"]
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000045",
+    "name": "Oda Kristoffersen",
+    "email": "oda.kristoffersen@example.com",
+    "phone": "+47 000 00 045",
+    "nextOfKin": {
+      "name": "Per Kristoffersen",
+      "phone": "+47 000 01 045"
+    },
+    "points": 1,
+    "extended": {
+      "dateOfBirth": "2004-06-11",
+      "addressLine1": "Nattlandsveien 25",
+      "addressLine2": null,
+      "postalCode": "5164",
+      "city": "Bergen"
+    },
+    "roles": [
+      {
+        "semester": "2026-2",
+        "roleId": 2,
+        "roleName": "Bartender",
+        "isCallAttendant": false,
+        "team": 1,
+        "isTeamLeader": true,
+        "contractLink": "https://example.com/contracts/oda-kristoffersen-2026-2.pdf",
+        "endedOn": "2026-10-12"
+      },
+      {
+        "semester": "2025-1",
+        "roleId": 3,
+        "roleName": "Vert",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/oda-kristoffersen-2025-1.pdf",
+        "endedOn": null
+      },
+      {
+        "semester": "2023-2",
+        "roleId": 9,
+        "roleName": "Stagecrew",
+        "isCallAttendant": false,
+        "team": null,
+        "isTeamLeader": false,
+        "contractLink": "https://example.com/contracts/oda-kristoffersen-2023-2.pdf",
+        "endedOn": null
+      }
+    ],
+    "dugnads": ["2026-2"]
   }
 ]

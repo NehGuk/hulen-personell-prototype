@@ -2,12 +2,12 @@ import { useState, useEffect } from "react"
 import Filters from "../Filters/Filters"
 import Table from "../Table/Table"
 import { getMembers } from "../../api/getMembers"
-import { type Member, type MemberRow, type RoleFilter, type SemesterFilter, CURRENT_PERIOD } from "../../types/types"
+import { type Member, type MemberRow, type RoleFilter, type SemesterFilter, CURRENT_SEMESTER } from "../../types/types"
 
 export default function DataArea() {
   const [members, setMembers] = useState<Member[]>([])
   const [role, setRole] = useState<RoleFilter>("All roles")
-  const [semester, setSemester] = useState<SemesterFilter>(CURRENT_PERIOD)
+  const [semester, setSemester] = useState<SemesterFilter>(CURRENT_SEMESTER)
   const [search, setSearch] = useState("")
 
   useEffect(() => {
@@ -22,15 +22,17 @@ export default function DataArea() {
   const rows = isSearching
     ? allRows.filter(
         ({ member, role: entry }) =>
-          member.full_name.toLowerCase().includes(query) ||
-          member.phone_number.toLowerCase().includes(query) ||
+          member.name.toLowerCase().includes(query) ||
+          member.phone.toLowerCase().includes(query) ||
           member.email.toLowerCase().includes(query) ||
-          entry.role.toLowerCase().includes(query) ||
-          entry.period.toLowerCase().includes(query) ||
-          (query === "!tl" && entry.is_team_leader)
+          entry.roleName.toLowerCase().includes(query) ||
+          entry.semester.toLowerCase().includes(query) ||
+          (query === "!tl" && entry.isTeamLeader) ||
+          (query === "!a" && entry.endedOn === null && entry.semester === CURRENT_SEMESTER)
       )
     : allRows.filter(
-        ({ role: entry }) => (role === "All roles" || entry.role === role) && (semester === "All semesters" || entry.period === semester)
+        ({ role: entry }) =>
+          (role === "All roles" || entry.roleName === role) && (semester === "All semesters" || entry.semester === semester)
       )
 
   return (

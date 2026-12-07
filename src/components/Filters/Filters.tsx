@@ -1,6 +1,6 @@
 import { ROLES, SEMESTERS } from "../../types/types"
 import type { RoleFilter, SemesterFilter } from "../../types/types"
-import { formatPeriod } from "../../ultils/formatPeriod"
+import { formatSemester } from "../../ultils/formatSemester"
 import SearchBar from "./SearchBar/SearchBar"
 
 type FiltersProps = {
@@ -47,7 +47,7 @@ export default function Filters({ role, onRoleChange, semester, onSemesterChange
           <option value="All semesters">{search !== "" ? "..." : "All semesters"}</option>
           {SEMESTERS.map((s) => (
             <option key={s} value={s}>
-              {formatPeriod(s)}
+              {formatSemester(s)}
             </option>
           ))}
         </select>

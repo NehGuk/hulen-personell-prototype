@@ -18,42 +18,54 @@ export const ROLES = [
   "Styret",
 ] as const
 
-export const SEMESTERS = ["2026_2", "2026_1", "2025_2", "2025_1", "2024_2", "2024_1", "2023_2", "2023_1"] as const
+export const SEMESTERS = ["2026-2", "2026-1", "2025-2", "2025-1", "2024-2", "2024-1", "2023-2", "2023-1"] as const
 
-export const CURRENT_PERIOD = "2026_2"
+export const CURRENT_SEMESTER = "2026-2"
 
 export type RoleName = (typeof ROLES)[number]
 
-export type Period = (typeof SEMESTERS)[number]
+export type Semester = (typeof SEMESTERS)[number]
+
+export type Team = 1 | 2 | 3
 
 export type RoleFilter = RoleName | "All roles"
 
-export type SemesterFilter = Period | "All semesters"
+export type SemesterFilter = Semester | "All semesters"
 
 export type Role = {
-  period: Period
-  role: RoleName
-  is_team_leader: boolean
-  is_call_attendant: boolean
-  active_contract: boolean
-  contract_path: string | null
+  semester: Semester
+  roleId: number
+  roleName: RoleName
+  isCallAttendant: boolean
+  team: Team | null // only Bartender and DJ have teams
+  isTeamLeader: boolean
+  contractLink: string
+  endedOn: string | null // ISO date (YYYY-MM-DD) if the person left mid-semester, otherwise null
+}
+
+export type NextOfKin = {
+  name: string
+  phone: string
+}
+
+export type ExtendedInfo = {
+  dateOfBirth: string // ISO date, YYYY-MM-DD
+  addressLine1: string
+  addressLine2: string | null
+  postalCode: string // string, not number: Norwegian codes can start with 0
+  city: string
 }
 
 export type Member = {
   id: string // uuid
-  full_name: string
+  name: string
   email: string
-  phone_number: string
-  address_line_1: string
-  address_line_2: string | null
-  postal_code: string
-  city: string
-  date_of_birth: string
-  roles: Role[] // newest first
+  phone: string
+  nextOfKin: NextOfKin
   points: number
-  dugnads: Period[] // newest first
-  next_of_kin_full_name: string | null
-  next_of_kin_phone_number: string | null
+  extended: ExtendedInfo
+  roles: Role[] // newest first
+  dugnads: Semester[] // newest first
 }
 
 export type MemberRow = {
