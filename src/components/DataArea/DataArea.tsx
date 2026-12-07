@@ -3,6 +3,7 @@ import Filters from "../Filters/Filters"
 import Table from "../Table/Table"
 import { getMembers } from "../../api/getMembers"
 import { type Member, type MemberRow, type RoleFilter, type SemesterFilter, CURRENT_SEMESTER } from "../../types/types"
+import AddVolunteerArea from "../AddVolunteerArea/AddVolunteerArea"
 
 export default function DataArea() {
   const [members, setMembers] = useState<Member[]>([])
@@ -41,7 +42,7 @@ export default function DataArea() {
       )
 
   return (
-    <section className="p-3">
+    <section className="p-3 md:p-6">
       <Filters
         role={role}
         onRoleChange={setRole}
@@ -50,6 +51,8 @@ export default function DataArea() {
         search={search}
         onSearchChange={(value) => setSearch(value.trimStart())}
       />
+      <AddVolunteerArea />
+
       <Table rows={rows} />
     </section>
   )
