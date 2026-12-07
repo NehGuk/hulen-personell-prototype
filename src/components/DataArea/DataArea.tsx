@@ -28,7 +28,8 @@ export default function DataArea() {
           entry.roleName.toLowerCase().includes(query) ||
           entry.semester.toLowerCase().includes(query) ||
           (query === "!tl" && entry.isTeamLeader) ||
-          (query === "!a" && entry.endedOn === null && entry.semester === CURRENT_SEMESTER)
+          (query === "!sa" && entry.endedOn === null && entry.semester === CURRENT_SEMESTER) ||
+          (query === "!si" && ((entry.endedOn !== null && entry.semester === CURRENT_SEMESTER) || entry.semester !== CURRENT_SEMESTER))
       )
     : allRows.filter(
         ({ role: entry }) =>

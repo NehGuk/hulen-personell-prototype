@@ -33,7 +33,7 @@ export default function Table({ rows }: TableProps) {
             <th className="pl-3 pr-5 pt-3 pb-3 whitespace-nowrap">Email</th>
             <th className="pl-3 pr-5 pt-3 pb-3 whitespace-nowrap">Phone</th>
             <th className="pl-3 pr-5 pt-3 pb-3 whitespace-nowrap">Team leader</th>
-            <th className="pl-3 pr-5 pt-3 pb-3 whitespace-nowrap">Active</th>
+            <th className="pl-3 pr-5 pt-3 pb-3 whitespace-nowrap">Status</th>
             <th className="pl-3 pr-5 pt-3 pb-3 whitespace-nowrap">Contract</th>
             <th className="pl-3 pr-5 pt-3 pb-3 whitespace-nowrap">Points</th>
             <th className="pl-3 pr-5 pt-3 pb-3 whitespace-nowrap">Dugnad</th>
@@ -54,7 +54,9 @@ export default function Table({ rows }: TableProps) {
               <td className="pl-3 pr-5 whitespace-nowrap text-deep-yellow">
                 {r.isTeamLeader && <Check size={20} className="text-deep-yellow" strokeWidth={1} />}
               </td>
-              <td className="pl-3 pr-5 whitespace-nowrap">{r.semester === CURRENT_SEMESTER && r.endedOn === null ? "Yep" : "Nope"}</td>
+              <td className="pl-3 pr-5 whitespace-nowrap">
+                {r.semester === CURRENT_SEMESTER && r.endedOn === null ? "Active" : "Inactive"}
+              </td>
               <td className="pl-3 pr-5 whitespace-nowrap">
                 <a href="/sample-contract-models/contract-sample.pdf" target="_blank">
                   <FileText
