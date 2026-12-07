@@ -27,9 +27,13 @@ export default function DataArea() {
           member.email.toLowerCase().includes(query) ||
           entry.roleName.toLowerCase().includes(query) ||
           entry.semester.toLowerCase().includes(query) ||
-          (query === "!tl" && entry.isTeamLeader) ||
-          (query === "!sa" && entry.endedOn === null && entry.semester === CURRENT_SEMESTER) ||
-          (query === "!si" && ((entry.endedOn !== null && entry.semester === CURRENT_SEMESTER) || entry.semester !== CURRENT_SEMESTER))
+          ((query === "!tl" || query === "team leader") &&
+            entry.isTeamLeader &&
+            entry.semester === CURRENT_SEMESTER &&
+            entry.endedOn === null) ||
+          ((query === "!sa" || query === "active") && entry.endedOn === null && entry.semester === CURRENT_SEMESTER) ||
+          ((query === "!si" || query === "inactive") &&
+            ((entry.endedOn !== null && entry.semester === CURRENT_SEMESTER) || entry.semester !== CURRENT_SEMESTER))
       )
     : allRows.filter(
         ({ role: entry }) =>
