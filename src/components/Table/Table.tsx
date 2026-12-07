@@ -17,9 +17,9 @@ export default function Table({ rows }: TableProps) {
 
   const sortedRows = [...rows].sort(
     (a, b) =>
+      b.role.semester.localeCompare(a.role.semester) ||
       a.role.roleName.localeCompare(b.role.roleName, "nb") ||
-      a.member.name.localeCompare(b.member.name, "nb") ||
-      b.role.semester.localeCompare(a.role.semester)
+      a.member.name.localeCompare(b.member.name, "nb")
   )
 
   return (
