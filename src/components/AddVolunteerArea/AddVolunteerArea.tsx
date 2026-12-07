@@ -11,7 +11,7 @@ export default function AddVolunteerArea() {
         onMouseLeave={() => setIsHovered(false)}
         className="w-full mx-auto text-deep-yellow hover:text-hulen-yellow hover:cursor-pointer transition-transform duration-200 ease-in-out hover:rotate-90"
       />
-      <a className={`my-2 text-hulen-yellow ${!isHovered && "invisible"}`}>Add volunteers</a>
+      <a className={`my-2 text-hulen-yellow ${!isHovered && "invisible"}`}>Add volunteer</a>
     </div>
   )
 }
