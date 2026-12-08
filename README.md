@@ -1,8 +1,10 @@
 # Hulen Personell | Prototype
 
-`under construction`
-
 A frontend for viewing and managing human resources at Hulen. We're building an application that shows a table with information retrieved from a database of volunteers, allowing managers to view and edit each entry. At the moment, though, the sample data is hard-coded in a JSON file. We'll connect this frontend to the real database once it becomes available.
+
+A live version of this prototype can be seen here:
+
+https://hulen-personnel-prototype.netlify.app
 
 ## Frontend
 
