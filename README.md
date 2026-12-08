@@ -6,7 +6,7 @@ A live version of this prototype can be seen here:
 
 https://hulen-personnel-prototype.netlify.app
 
-At the moment, though, the sample data is hard-coded in a JSON file. We'll connect this frontend to the real database once it becomes available.
+At the moment the sample data is hard-coded in a JSON file. We'll connect this frontend to the real database once it becomes available.
 
 ## Frontend
 
@@ -38,5 +38,10 @@ Assuming you have NodeJS installed, just clone the repo and install its dependen
 git clone <repo-url>
 cd hulen-personell-prototype
 pnpm install
+```
+
+Then, for checking out the developemnt preview:
+
+```shell
 pnpm dev
 ```
