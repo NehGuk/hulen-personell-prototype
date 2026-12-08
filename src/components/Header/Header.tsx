@@ -9,7 +9,7 @@ export default function Header({ isLoggedIn, onLogout }: HeaderProps) {
   return (
     <header className={`p-3 md:p-6 ${isLoggedIn ? "flex justify-between" : "text-center mt-24"}`}>
       <h1>
-        <span className="text-hulen-yellow">Hulen</span> Personell
+        <span className="text-hulen-yellow">Hulen</span> Personnel
       </h1>
       {isLoggedIn && (
         <button onClick={onLogout} className="font-sans uppercase text-md hover:underline hover:underline-offset-3">
