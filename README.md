@@ -40,7 +40,7 @@ cd hulen-personell-prototype
 pnpm install
 ```
 
-Then, for checking out the developemnt preview:
+Then, for checking out the development preview:
 
 ```shell
 pnpm dev
