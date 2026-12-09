@@ -10,8 +10,9 @@ export default function Table({ rows }: TableProps) {
   if (rows.length === 0)
     return (
       <div className="">
-        <Skull size={80} strokeWidth={1} className="text-red mx-auto mt-14 md:mt-36" />
-        <p className="text-red mt-6 text-center font-bold text-xl">Oops, no matches for these filters!</p>
+        <hr className="border-t-3 border-deep-yellow/30"></hr>
+        <Skull size={80} strokeWidth={1} className="text-deep-yellow mx-auto mt-14 md:mt-36" />
+        <p className="text-deep-yellow mt-6 text-center font-bold text-xl">Nothing here!</p>
       </div>
     )
 
